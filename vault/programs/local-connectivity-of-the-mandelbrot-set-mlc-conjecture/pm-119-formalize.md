@@ -6,7 +6,7 @@ title: "Formalize Local Connectivity of the Mandelbrot Set (MLC Conjecture) in L
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/#step-pm-119-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Local C
 ### Unlocks
 
 - [[programs/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/pm-119-frontier|Map barriers, subcases & attack frontier for Local Connectivity of the Mandelbrot Set (MLC Conjecture)]]
+- [[programs/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/frt_1bf699900391|Push the frontier: Local Connectivity of the Mandelbrot Set (MLC Conjecture)]]
 
 <!-- agihome:end -->
 

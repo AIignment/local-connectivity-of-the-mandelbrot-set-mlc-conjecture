@@ -27,6 +27,8 @@ Determine whether the Mandelbrot set M = {c in C : the orbit of 0 under z -> z^2
 
 - [[programs/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/pm-119-formalize|Formalize Local Connectivity of the Mandelbrot Set (MLC Conjecture) in Lean 4]] `verified` · w20
 - [[programs/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/pm-119-frontier|Map barriers, subcases & attack frontier for Local Connectivity of the Mandelbrot Set (MLC Conjecture)]] `verified` · w30
+- [[programs/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/frt_1bf699900391|Push the frontier: Local Connectivity of the Mandelbrot Set (MLC Conjecture)]] `verified` · w60
+- [[programs/local-connectivity-of-the-mandelbrot-set-mlc-conjecture/task_5041fb14cbe4829e|Compute the fixed-point cardioid and period-two multiplier disk]] `verified` · w10
 
 <!-- agihome:end -->
 
